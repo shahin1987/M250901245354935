@@ -1,0 +1,12 @@
+sale_order_contract/
+├── __init__.py
+├── __manifest__.py
+├── models/
+│   ├── __init__.py
+│   ├── sale_order_contract.py
+│   └── sale_order.py
+└── views/
+    ├── sale_order_contract_views.xml
+    ├── sale_order_views.xml
+    └── sale_order_contract_menu.xml
+  
